@@ -33,7 +33,7 @@ Developed a structured and refreshable Sales MIS reporting workflow that combine
 
 ## Project File
 The complete Excel dashboard is available in:
-[Download Excel Dashboard](./Sales_MIS_Reporting_and_Power_Query_Automation.xlsx)
+[Download Sales MIS Reporting & Power Query Automation](./Sales_MIS_Reporting_and_Power_Query_Automation.xlsx)
 
 
 
