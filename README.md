@@ -1,51 +1,39 @@
-# Sales MIS Reporting Dashboard
+# Sales MIS Reporting and Power Query Automation
 ## Project Overview
-This Project is an Excel-based Sales MIS Reporting Dashboard created to analyze sales performance and provide management-level Insights.
-## Objective
-The objective of this project is to organize sales data, calculate key performance Indicators, analyze salesperson, product and regional
-performance, and present the results in a clear MIS reporting format.
-## Tools used
+This Project focuses on developing a Sales MIS Reporting Dashboard using Microsoft Excel, Advance Excel, and Power Query to automate monthly sales data consolidation, data cleaning and reporting.
+
+## Tools & Technologies
 - Microsoft Excel
+- Advanced Excel Formulas
 - PivotTables
 - PivotCharts
-- Excel formulas
 - Data formatting and sorting
 - KPI reporting
-## Key Performance Indicators
-The dashboard includes:
-- Total Orders
-- Total Net sales
-- Quantity Sold
-- Average Order Value
-## Salesperson Performance
-Salesperson performance is analyzed using:
-- Total Orders
-- Total Net Sales
-This helps compare individual salesperson performance.
-## Product Performance
-Product performance is analyzed using:
-- Quantity Sold
-- Total Net Sales
-This helps identify products with higher sales contribution and demand.
-## Region Performance
-Regional performance is analyzed using:
-- Total Orders
-- Total Net Sales
-This provides a comparison of sales performance across regions
+- Power query(Data cleaning, Transformation, Append Queries, Merge Queries and Data Refresh)
+
+## Excel Reporting Features
+- Developed a Sales MIS dashboard to monitor sales performance.
+- Used Excel formulas for calculations and data analysis.
+- Created Pivot Tables and Pivot Charts for summarized sales reporting.
+- Applied data formatting and sorting for structured reporting.
+  
+## Power Query Automation
+- Sales performance monitoring.
+- Total net sales, order volume, quantity sold, and Average Order Value(AVO).
+- Data Cleaning and standardization to improve data accuracy.
+- consolidated monthly sales datasets using Append Queries.
+- Combined sales data with employee master data using Merge Queries.
+- Automated data refresh using Refresh all.
 
 ## Management Insights
 The report Provides management-oriented insights based on salesperson, product and regional performance.
 
-## Skills Demonstrated
-- Excel MIS Reporting
-- Data Analysis
-- KPI Reporting
-- PivotTables
-- PivotCharts
-- Sales Performance Analysis
-- Management Reporting
-- Data Visualization
+## Project Outcome
+Developed a structured and refreshable Sales MIS reporting workflow that combines Excel-based dashboard reporting with Power Query automation, reducing repetitive manual data preparation and supporting accurate sales analysis.
 
 ## Project File
 The complete Excel dashboard is available in:
-[Sales_MIS_Reporting_Dashboard.xlsx](./Sales_MIS_Reporting_Dashboard.xlsx)
+Sales_MIS_Reporting_and_Power_Query_Automation.xlsx
+
+
+
